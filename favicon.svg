@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="20 110 436 350"><rect x="20" y="110" width="436" height="350" rx="40" fill="#111113"/>
-<clipPath id="c"><rect x="0" y="0" width="238" height="500"/></clipPath>
-<path clip-path="url(#c)" d="M40 290 L200 130 L290 220" fill="none" stroke="#C9A84C" stroke-width="34"/>
+<polygon points="27.98,277.98 200,105.96 238,143.96 238,192.04 200,154.04 52.02,302.02" fill="#C9A84C"/>
 <rect x="88" y="230" width="34" height="210" fill="#C9A84C"/>
 <rect x="250" y="150" width="35" height="290" fill="#C9A84C" stroke="#111113" stroke-width="12" paint-order="stroke"/>
 <g fill="none" stroke="#C9A84C" stroke-width="34"><path d="M268 167 H355 a62 62 0 0 1 0 124 H268"/><path d="M268 291 H370 a66 66 0 0 1 0 132 H268"/></g>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AB Handyman - Airdrie &amp; Calgary Handyman | Small jobs. Done right.</title>
-<meta name="description" content="Local handyman based in Airdrie, serving Airdrie and north Calgary. TV mounting, drywall repair, doors, shelves, blinds, flooring and small deck and fence repairs. Text a photo, get a written price before we come. Pay when it's done.">
+<meta name="description" content="Local handyman based in Airdrie, serving Airdrie and north Calgary. TV mounting, drywall, doors, flooring, painting, deck and fence repairs and basement finishing. Text a photo, get a written price before we come.">
 <link rel="canonical" href="https://abhandyman.ca/">
 <meta property="og:title" content="AB Handyman - Small jobs. Done right.">
 <meta property="og:description" content="Airdrie-based handyman. Text a photo, get a written price. Pay when it's done.">
@@ -15,105 +15,233 @@
 {"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"AB Handyman - Calgary","url":"https://abhandyman.ca/","image":"https://abhandyman.ca/og.png","telephone":"+15878160404","slogan":"Small jobs. Done right.","parentOrganization":{"@type":"Organization","name":"Arch and Bow Builders Ltd."},"areaServed":[{"@type":"City","name":"Airdrie"},{"@type":"City","name":"Calgary"}],"address":{"@type":"PostalAddress","addressLocality":"Airdrie","addressRegion":"AB","addressCountry":"CA"}}
 </script>
 <style>
-:root{--gold:#C9A84C;--gold-d:#9B7B1A;--ink:#111113;--grey:#232326;--mut:#55555B;--bg:#FAFAF8}
+:root{--gold:#C9A84C;--gold-l:#E2C878;--gold-d:#9B7B1A;--ink:#111113;--grey:#1C1C1F;--line:#2C2C31;--mut:#5A5A61;--bg:#F6F4EF}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{background:var(--ink);color:#fff}
-header .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:20px;letter-spacing:.5px}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:"Arial Black","Segoe UI",Arial,sans-serif;letter-spacing:-.5px;line-height:1.1}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:var(--ink);font-weight:800;padding:15px 24px;border-radius:8px;transition:transform .15s,background .15s}
+.btn:hover{background:var(--gold-l);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #45454C}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn svg{width:20px;height:20px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(17,17,19,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;font-family:"Arial Black",Arial,sans-serif;font-size:19px}
 .brand b{color:var(--gold)}
-.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:6px}
-.btn.alt{background:transparent;color:#fff;border:2px solid var(--gold)}
-.hero{background:var(--ink);color:#fff;padding:56px 0 64px}
-.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.1;max-width:760px}
+.hdr-phone{color:#fff;font-weight:700;display:flex;align-items:center;gap:8px}
+.hdr-phone svg{width:18px;height:18px;color:var(--gold)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 85% 20%,#2A2618 0%,transparent 60%),var(--ink);color:#fff;padding:84px 0 96px}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 46px,rgba(201,168,76,.035) 46px 48px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,72px);margin:14px 0 20px}
 .hero h1 span{color:var(--gold)}
-.hero p{font-size:19px;color:#CFCFD4;max-width:640px;margin:18px 0 28px}
+.hero p.lead{font-size:20px;color:#C9C9CF;max-width:580px;margin-bottom:30px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-section{padding:56px 0}
-h2{font-size:30px;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{background:#fff;border:1px solid #E6E4DE;border-radius:8px;padding:20px}
-.card h3{font-size:18px;margin-bottom:6px}
+.mark{justify-self:center;width:100%;max-width:360px;height:auto;aspect-ratio:436/350;overflow:visible;filter:drop-shadow(0 30px 60px rgba(201,168,76,.18))}
+.trust{grid-column:1/-1;position:relative;z-index:1;margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.trust div{background:#151517;padding:18px 20px;display:flex;gap:12px;align-items:center;font-weight:700;font-size:15px}
+.trust svg{width:26px;height:26px;flex:none;color:var(--gold)}
+
+/* sections */
+section{padding:88px 0}
+.head{max-width:640px;margin-bottom:40px}
+.head h2{font-size:clamp(30px,4vw,42px);margin-top:10px}
+.head p{color:var(--mut);font-size:18px;margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{position:relative;background:#fff;border:1px solid #E7E3D8;border-radius:12px;padding:26px 24px;transition:transform .15s,box-shadow .15s,border-color .15s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(17,17,19,.08);border-color:var(--gold)}
+.card .ic{width:52px;height:52px;border-radius:12px;background:var(--ink);display:grid;place-items:center;margin-bottom:16px}
+.card .ic svg{width:28px;height:28px;color:var(--gold)}
+.card h3{font-size:19px;margin-bottom:8px}
 .card p{color:var(--mut);font-size:15px}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.steps div{background:var(--grey);color:#fff;border-radius:8px;padding:22px}
-.steps div::before{counter-increment:s;content:counter(s);display:block;color:var(--gold);font-weight:900;font-size:30px}
+.card.big{grid-column:span 2;background:var(--ink);color:#fff;border-color:var(--ink)}
+.card.big p{color:#BDBDC4}
+.card.big .ic{background:var(--gold)}
+.card.big .ic svg{color:var(--ink)}
+.tag{display:inline-block;margin-top:12px;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
+.note{margin-top:22px;font-size:14px;color:var(--mut)}
+
 .dark{background:var(--ink);color:#fff}
-.dark p{color:#CFCFD4}
-.note{font-size:14px;color:var(--mut);margin-top:14px}
-details{background:#fff;border:1px solid #E6E4DE;border-radius:8px;padding:16px 18px;margin-bottom:10px}
-summary{font-weight:700;cursor:pointer}
-details p{margin-top:8px;color:var(--mut)}
-footer{background:var(--ink);color:#8C8C92;font-size:14px;padding:28px 0}
+.dark .head p{color:#BDBDC4}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:var(--grey);border:1px solid var(--line);border-radius:12px;padding:26px 22px;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:"Arial Black",Arial;font-size:42px;color:var(--gold);opacity:.9;display:block;margin-bottom:10px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step p{color:#BDBDC4;font-size:15px}
+
+.area{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.pills span{background:#fff;border:1px solid #E7E3D8;border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px}
+.pills span.on{background:var(--gold);border-color:var(--gold)}
+.quote{background:#fff;border-left:5px solid var(--gold);border-radius:10px;padding:28px;font-size:19px}
+.quote small{display:block;margin-top:12px;color:var(--mut);font-size:14px}
+
+details{background:#fff;border:1px solid #E7E3D8;border-radius:10px;padding:18px 22px;margin-bottom:12px}
+details[open]{border-color:var(--gold)}
+summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
+details[open] summary::after{content:"\2013"}
+details p{margin-top:10px;color:var(--mut)}
+
+.band{background:linear-gradient(135deg,var(--gold) 0%,var(--gold-l) 100%);color:var(--ink);padding:64px 0}
+.band .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.band h2{font-size:clamp(28px,3.6vw,40px)}
+.band .btn{background:var(--ink);color:#fff}
+.band .btn:hover{background:#000}
+
+footer{background:var(--ink);color:#8C8C92;font-size:14px;padding:34px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 footer b{color:#fff}
+
+.mbar{display:none}
+@media(max-width:860px){
+  .hero{padding:56px 0 64px}
+  .hero .wrap{grid-template-columns:1fr}
+  .mark{display:none}
+  .trust{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .area{grid-template-columns:1fr}
+  .card.big{grid-column:auto}
+  .hdr-phone span{display:none}
+  section{padding:64px 0}
+  body{padding-bottom:70px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:30;background:var(--ink);border-top:1px solid var(--line)}
+  .mbar a{padding:16px;text-align:center;font-weight:800;color:#fff}
+  .mbar a:first-child{background:var(--gold);color:var(--ink)}
+}
+@media(max-width:520px){.trust,.steps{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 4h16v12H9l-5 4z"/><circle cx="9" cy="10" r="1.2" fill="currentColor"/><circle cx="12" cy="10" r="1.2" fill="currentColor"/><circle cx="15" cy="10" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h9l4 4v14H6z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M9 12h7M9 16h7M9 8h4"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M16 12.5h2M3 9h18"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="i-patch" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="8" width="8" height="8" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 2"/></symbol>
+    <symbol id="i-door" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M6 21V3h12v18M3 21h18"/><circle cx="15" cy="12" r="1.3" fill="currentColor"/></symbol>
+    <symbol id="i-floor" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 5h18v14H3zM3 9.7h18M3 14.3h18M10 5v4.7M15 9.7v4.6M8 14.3V19"/></symbol>
+    <symbol id="i-roller" viewBox="0 0 24 24"><rect x="3" y="3" width="15" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M18 6h2v5h-8v3M12 14v7"/></symbol>
+    <symbol id="i-fence" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 21V7l2-3 2 3v14M11 21V7l2-3 2 3v14M18 21V7l2-3 2 3v14M2 11h20M2 17h20"/></symbol>
+    <symbol id="i-stairs" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 21h18V4h-4v4h-4v4H9v4H5v5"/></symbol>
+    <symbol id="i-shelf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 8h18M3 16h18M6 8v3M18 16v3M9 4h3v4H9zM14 12h4v4h-4z"/></symbol>
+    <symbol id="i-trim" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 4v16h16M8 4v12h12"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11 6h9M11 12h9M11 18h9"/></symbol>
+    <symbol id="logo" viewBox="20 110 436 350">
+      <polygon points="27.98,277.98 200,105.96 238,143.96 238,192.04 200,154.04 52.02,302.02" fill="#C9A84C"/>
+      <rect x="88" y="230" width="34" height="210" fill="#C9A84C"/>
+      <rect x="250" y="150" width="35" height="290" fill="#C9A84C" stroke="#111113" stroke-width="12" paint-order="stroke"/>
+      <g fill="none" stroke="#C9A84C" stroke-width="34"><path d="M268 167 H355 a62 62 0 0 1 0 124 H268"/><path d="M268 291 H370 a66 66 0 0 1 0 132 H268"/></g>
+      <path d="M150 286 h56 l8 -10 h46 q48 2 74 52 q-30 -22 -74 -20 v16 h-46 l-8 -10 h-56 z" fill="#fff" stroke="#111113" stroke-width="10" paint-order="stroke"/>
+    </symbol>
+  </defs>
+</svg>
+
 <header><div class="wrap">
-  <a class="brand" href="/"><img src="favicon.svg" width="36" height="36" alt=""><span><b>AB</b> HANDYMAN</span></a>
-  <a class="btn" href="sms:+15878160404">Text a photo</a>
+  <a class="brand" href="/"><svg width="40" height="32"><use href="#logo"/></svg><span><b>AB</b> HANDYMAN</span></a>
+  <a class="hdr-phone" href="tel:+15878160404"><svg><use href="#i-phone"/></svg><span>587-816-0404</span></a>
 </div></header>
 
-<div class="hero"><div class="wrap">
-  <h1>Small jobs. <span>Done right.</span></h1>
-  <p>Your local handyman, based in Airdrie and serving Airdrie and north Calgary. Send a photo of the job and get a written price before I come. You pay when it's done. Insured and WCB covered.</p>
-  <div class="cta">
-    <a class="btn" href="sms:+15878160404">Text a photo</a>
-    <a class="btn alt" href="tel:+15878160404">Call 587-816-0404</a>
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Airdrie &amp; north Calgary</span>
+      <h1>Small jobs.<br><span>Done right.</span></h1>
+      <p class="lead">Your local handyman, based in Airdrie. Send a photo of the job and get a written price before I come. You pay when it's done.</p>
+      <div class="cta">
+        <a class="btn" href="sms:+15878160404"><svg><use href="#i-chat"/></svg>Text a photo</a>
+        <a class="btn ghost" href="tel:+15878160404"><svg><use href="#i-phone"/></svg>587-816-0404</a>
+      </div>
+    </div>
+    <svg class="mark" viewBox="20 110 436 350" role="img" aria-label="AB Handyman"><use href="#logo"/></svg>
   </div>
-</div></div>
+  <div class="wrap">
+    <div class="trust">
+      <div><svg><use href="#i-doc"/></svg>Written price first</div>
+      <div><svg><use href="#i-wallet"/></svg>Pay when it's done</div>
+      <div><svg><use href="#i-shield"/></svg>Insured and WCB covered</div>
+      <div><svg><use href="#i-pin"/></svg>Based in Airdrie</div>
+    </div>
+  </div>
+</div>
 
-<section><div class="wrap">
-  <h2>What I do</h2>
-  <div class="grid">
-    <div class="card"><h3>TV mounting</h3><p>Drywall, brick or over the fireplace. Level, into studs, cables tidied.</p></div>
-    <div class="card"><h3>Drywall repair</h3><p>Holes, dents, cracks and patches, filled, sanded and ready for paint.</p></div>
-    <div class="card"><h3>Doors</h3><p>Doors that stick, rub or won't latch. Hinges, handles, strikes and weatherstrip.</p></div>
-    <div class="card"><h3>Shelves, blinds and curtains</h3><p>Shelves, curtain rods, blinds, mirrors and pictures, hung straight and solid.</p></div>
-    <div class="card"><h3>Flooring</h3><p>Laminate and vinyl plank installs, board repairs, transitions and baseboards put back after.</p></div>
-    <div class="card"><h3>Painting and touch-ups</h3><p>Walls, trim and doors. Small rooms and the scuffs after a move.</p></div>
-    <div class="card"><h3>Deck and fence repairs</h3><p>Loose or rotten boards, wobbly railings, sagging gates, broken pickets and stairs.</p></div>
-    <div class="card"><h3>Trim and caulking</h3><p>Baseboards, trim repairs and fresh caulking around tubs and sinks.</p></div>
-    <div class="card"><h3>The to-do list</h3><p>A few small jobs in one visit. Send the list and I'll price it in one go.</p></div>
+<section id="services"><div class="wrap">
+  <div class="head">
+    <span class="eyebrow">What I do</span>
+    <h2>From a sticking door to a finished basement</h2>
+    <p>One local guy with the tools for it. Big list or one small job, you get one written price.</p>
   </div>
-  <p class="note">Wiring, plumbing and gas work need a licensed tradesperson in Alberta. If your job needs one, I'll tell you up front.</p>
+  <div class="grid">
+    <div class="card big"><div class="ic"><svg><use href="#i-stairs"/></svg></div><h3>Basement finishing</h3><p>Framing, insulation, drywall, flooring, trim, doors and paint, start to finish. Permits pulled, and licensed electricians and plumbers for the wiring and plumbing.</p><span class="tag">Free site visit</span></div>
+    <div class="card"><div class="ic"><svg><use href="#i-roller"/></svg></div><h3>Painting</h3><p>Rooms, ceilings, trim and doors. Patched and prepped first, clean lines after.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-floor"/></svg></div><h3>Flooring</h3><p>Laminate and vinyl plank installs, board repairs, transitions and baseboards put back after.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-fence"/></svg></div><h3>Deck and fence repairs</h3><p>Loose or rotten boards, wobbly railings, sagging gates, broken pickets and stairs.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-patch"/></svg></div><h3>Drywall repair</h3><p>Holes, dents, cracks and patches, filled, sanded and ready for paint.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-tv"/></svg></div><h3>TV mounting</h3><p>Drywall, brick or over the fireplace. Level, into studs, cables tidied.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-door"/></svg></div><h3>Doors</h3><p>Doors that stick, rub or won't latch. Hinges, handles, strikes and weatherstrip.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-shelf"/></svg></div><h3>Shelves, blinds and curtains</h3><p>Shelves, curtain rods, blinds, mirrors and pictures, hung straight and solid.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-trim"/></svg></div><h3>Trim and caulking</h3><p>Baseboards, trim repairs and fresh caulking around tubs and sinks.</p></div>
+    <div class="card"><div class="ic"><svg><use href="#i-list"/></svg></div><h3>The to-do list</h3><p>A few small jobs in one visit. Send the list and I'll price it in one go.</p></div>
+  </div>
+  <p class="note">Wiring, plumbing and gas work need a licensed tradesperson in Alberta. On basements I bring licensed trades in; on small jobs I'll tell you up front if you need one.</p>
 </div></section>
 
 <section class="dark"><div class="wrap">
-  <h2>How it works</h2>
+  <div class="head">
+    <span class="eyebrow">How it works</span>
+    <h2>No surprises on the bill</h2>
+    <p>You know the price before I come, and you know when I'm coming.</p>
+  </div>
   <div class="steps">
-    <div><h3>Text a photo</h3><p>Send a picture of the job and where you are. Most small jobs can be priced from a photo.</p></div>
-    <div><h3>Get a written price</h3><p>You get the price in writing before I come. The bill matches it.</p></div>
-    <div><h3>I show up when I say</h3><p>A reminder the night before and an "on my way" text on the day.</p></div>
-    <div><h3>Pay when it's done</h3><p>No deposit for small jobs. You check the work, then you pay.</p></div>
+    <div class="step"><h3>Text a photo</h3><p>Send a picture of the job and your area. Most small jobs can be priced from a photo.</p></div>
+    <div class="step"><h3>Get a written price</h3><p>The price comes in writing before any work. The bill matches it.</p></div>
+    <div class="step"><h3>I show up when I say</h3><p>A reminder the night before and an "on my way" text on the day.</p></div>
+    <div class="step"><h3>Pay when it's done</h3><p>No deposit on small jobs. You check the work, then you pay.</p></div>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <h2>Where I work</h2>
-  <p>Based in Airdrie. I cover all of Airdrie and north Calgary.</p>
+<section><div class="wrap area">
+  <div>
+    <span class="eyebrow">Where I work</span>
+    <h2 style="font-size:clamp(30px,4vw,42px);margin-top:10px">Airdrie first. North Calgary too.</h2>
+    <div class="pills">
+      <span class="on">Airdrie</span><span>Coopers Crossing</span><span>Ravenswood</span><span>Bayside</span><span>Kings Heights</span><span>Reunion</span><span class="on">North Calgary</span>
+    </div>
+  </div>
+  <div class="quote">"Send me a photo and I'll tell you the price before I come. If the job needs a licensed trade, I'll say so first."<small>AB Handyman</small></div>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap">
-  <h2>Questions</h2>
-  <details><summary>Can you give me a price without coming out?</summary><p>For most small jobs, yes. Text a clear photo and a short note. If a job really needs a look first, I'll tell you.</p></details>
+<section style="padding-top:0"><div class="wrap" style="max-width:820px">
+  <div class="head"><span class="eyebrow">Questions</span><h2>Before you text</h2></div>
+  <details><summary>Can you give me a price without coming out?</summary><p>For most small jobs, yes. Text a clear photo and a short note. Bigger jobs like basements get a free site visit first.</p></details>
   <details><summary>Do you take a deposit?</summary><p>No. For small jobs you pay when the work is done and you're happy with it.</p></details>
   <details><summary>Are you insured?</summary><p>Yes. AB Handyman carries liability insurance and WCB coverage through Arch and Bow Builders Ltd.</p></details>
-  <details><summary>Do you do electrical or plumbing?</summary><p>No. Those are licensed trades in Alberta. If your job needs an electrician or plumber, I'll say so before any work starts.</p></details>
+  <details><summary>Do you do electrical or plumbing?</summary><p>Not myself. Those are licensed trades in Alberta. On basement finishing I bring in licensed electricians and plumbers. On small jobs I'll tell you before any work starts.</p></details>
   <details><summary>What's the smallest job you'll take?</summary><p>One small job is fine. Got a few? Group them into one visit and it costs you less.</p></details>
 </div></section>
 
-<section class="dark"><div class="wrap">
+<div class="band"><div class="wrap">
   <h2>Got a job on your list?</h2>
-  <p style="margin-bottom:22px">Text a photo and I'll get back to you the same day.</p>
-  <div class="cta"><a class="btn" href="sms:+15878160404">Text a photo</a><a class="btn alt" href="tel:+15878160404">Call 587-816-0404</a></div>
-</div></section>
+  <a class="btn" href="sms:+15878160404"><svg><use href="#i-chat"/></svg>Text a photo to 587-816-0404</a>
+</div></div>
 
 <footer><div class="wrap">
   <p><b>AB Handyman - Calgary</b> &middot; Airdrie, Alberta &middot; <a href="tel:+15878160404">587-816-0404</a></p>
   <p>A division of Arch and Bow Builders Ltd.</p>
 </div></footer>
+
+<nav class="mbar"><a href="sms:+15878160404">Text a photo</a><a href="tel:+15878160404">Call</a></nav>
 </body>
 </html>
